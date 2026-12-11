@@ -14,7 +14,7 @@
 
 🔧 Electronics Enthusiast: Enjoy designing and building custom split keyboards and tinkering with hardware projects.
 
-💭 Tech Blogger: Sharing about my intrests and it projects at https://dverdonschot.github.io
+💭 Tech Blogger: Sharing about my intrests and it projects at https://dennis-verdonschot.nl
 
 ⌨️ Touch Typing Enthusiast : Maintaining https://typetutor.org to help others master touch typing skills.
 
